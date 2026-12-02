@@ -22,19 +22,8 @@ object Y2026D02 : Solution {
                 .first
     }
 
-    /**
-     * Rearrange the [instructions] so that the total robot travel distance is maximized.
-     * Assumes the original position is [Waypoint.Red].
-     */
+    /** Rearrange the [instructions] so that the total robot travel distance from the [startingPoint] is maximized. */
     private fun rearrange(instructions: List<Waypoint>, startingPoint: Waypoint = Waypoint.Red): List<Waypoint> {
-        fun Waypoint.ideals() = buildList {
-            add(this@ideals)
-            addAll(Waypoint.entries.slice(0 until ordinal).reversed())
-            addAll(Waypoint.entries.slice(ordinal + 1 until Waypoint.entries.size).reversed())
-        }
-
-        val ideals = Waypoint.entries.associateWith { it.ideals() }
-
         val instructionPool = instructions.groupingBy { it }.eachCount().toMutableMap()
         fun takeIfAvailable(waypoint: Waypoint): Boolean {
             val remaining = instructionPool[waypoint]?.takeIf { it > 0 } ?: return false
@@ -42,13 +31,17 @@ object Y2026D02 : Solution {
             return true
         }
 
+        fun Waypoint.ideals(): Sequence<Waypoint> = sequence {
+            val total = Waypoint.entries.size
+            for (next in total downTo 1) {
+                yield(Waypoint.entries[(ordinal + next) % total])
+            }
+        }
+
         return buildList(capacity = instructions.size) {
             var current = startingPoint
             repeat(instructions.size) {
-                current = ideals
-                    .getValue(current)
-                    .first(::takeIfAvailable)
-                    .also(::add)
+                current = current.ideals().first(::takeIfAvailable).also(::add)
             }
         }
     }
