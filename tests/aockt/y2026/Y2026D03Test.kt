@@ -4,7 +4,7 @@ import io.github.jadarma.aockt.AdventDay
 import io.github.jadarma.aockt.AdventSpec
 
 @AdventDay(2026, 3, "Foggy Forest")
-object Y2026D03Test : AdventSpec<Y2026D03>({
+class Y2026D03Test : AdventSpec<Y2026D03>({
 
     partOne {
         listOf(
