@@ -15,7 +15,7 @@ _"Anything that's worth doing, is worth overdoing."_
 Table of contents to jump straight to the problem you're looking for.
 
 <details open>
- <summary>2026 (8x⭐)</summary>
+ <summary>2026 (10x⭐)</summary>
  
  | Day | Title                                                     | Stars |
  |:---:|:----------------------------------------------------------|:-----:|
@@ -23,6 +23,7 @@ Table of contents to jump straight to the problem you're looking for.
  | 02  | [Fulminating Farmland](solutions/aockt/y2026/Y2026D02.kt) | ⭐⭐  | 
  | 03  | [Foggy Forest](solutions/aockt/y2026/Y2026D03.kt)         | ⭐⭐  | 
  | 04  | [Perilous Pier](solutions/aockt/y2026/Y2026D04.kt)        | ⭐⭐  | 
+ | 05  | [Rhythmic Factory](solutions/aockt/y2026/Y2026D05.kt)     | ⭐⭐  | 
 
 </details>
 
