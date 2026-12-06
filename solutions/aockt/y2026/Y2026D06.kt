@@ -73,9 +73,8 @@ object Y2026D06 : Solution {
          * The center is defined as the light that is the same distance away from all corners.
          */
         val centerId: Int
-            get() = wiring.entries
-                .filter { it.value.size == 2 }
-                .map { distancesFrom(it.key) }
+            get() = corners
+                .map { distancesFrom(it) }
                 .let { distances ->
                     wiring.keys.first { node ->
                         distances.map { it.getValue(node) }.toSet().size == 1
