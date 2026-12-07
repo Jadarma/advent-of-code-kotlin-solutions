@@ -35,7 +35,7 @@ dependencies {
     testImplementation("io.kotest:kotest-runner-junit5:$kotestVersion")
 
     // For those pesky Linear Algebra days... Am sorry.
-    // Current list of shame: Y2025D10
+    // Current list of shame: Y2025D10, Y2026D07
     implementation("tools.aqua:z3-turnkey:5.3.3")
 }
 

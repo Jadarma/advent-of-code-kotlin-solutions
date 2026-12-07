@@ -15,7 +15,7 @@ _"Anything that's worth doing, is worth overdoing."_
 Table of contents to jump straight to the problem you're looking for.
 
 <details open>
- <summary>2026 (12x⭐)</summary>
+ <summary>2026 (14x⭐)</summary>
  
  | Day | Title                                                     | Stars |
  |:---:|:----------------------------------------------------------|:-----:|
@@ -25,6 +25,7 @@ Table of contents to jump straight to the problem you're looking for.
  | 04  | [Perilous Pier](solutions/aockt/y2026/Y2026D04.kt)        | ⭐⭐  | 
  | 05  | [Rhythmic Factory](solutions/aockt/y2026/Y2026D05.kt)     | ⭐⭐  | 
  | 06  | [Obscured Airfield](solutions/aockt/y2026/Y2026D06.kt)    | ⭐⭐  | 
+ | 07  | [Lava Flows](solutions/aockt/y2026/Y2026D07.kt)           | ⭐⭐  | 
 
 </details>
 
