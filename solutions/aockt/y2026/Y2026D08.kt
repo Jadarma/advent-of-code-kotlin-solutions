@@ -7,7 +7,7 @@ import kotlin.math.sqrt
 object Y2026D08 : Solution {
 
     /** Generate a Word-Pass from the following [seed], reading a password of given [length] from the [start] index. */
-    private fun wordPass(seed: String, start: Long, length: Int): String {
+    private fun wordPass(seed: String, start: Long, length: Int): String = buildString(capacity = length) {
         /**
          * Find the symbol at the given [index] in the extended seed by backtracking it to the original copy.
          * The key is that the seed suffix expands by triangular numbers at each step _(1, 3, 6, ...)_
@@ -27,10 +27,8 @@ object Y2026D08 : Solution {
             return charAt(2 * step + fromEnd)
         }
 
-        return buildString(capacity = length) {
-            repeat(length) { index ->
-                append(charAt(start + index))
-            }
+        repeat(length) { index ->
+            append(charAt(start + index))
         }
     }
 
