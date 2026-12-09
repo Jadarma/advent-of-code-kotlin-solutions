@@ -15,7 +15,7 @@ _"Anything that's worth doing, is worth overdoing."_
 Table of contents to jump straight to the problem you're looking for.
 
 <details open>
- <summary>2026 (16x⭐)</summary>
+ <summary>2026 (18x⭐)</summary>
  
  | Day | Title                                                     | Stars |
  |:---:|:----------------------------------------------------------|:-----:|
@@ -27,6 +27,7 @@ Table of contents to jump straight to the problem you're looking for.
  | 06  | [Obscured Airfield](solutions/aockt/y2026/Y2026D06.kt)    | ⭐⭐  | 
  | 07  | [Lava Flows](solutions/aockt/y2026/Y2026D07.kt)           | ⭐⭐  | 
  | 08  | [Word Pass](solutions/aockt/y2026/Y2026D08.kt)            | ⭐⭐  | 
+ | 09  | [Peaceful Parlor](solutions/aockt/y2026/Y2026D09.kt)      | ⭐⭐  | 
 
 </details>
 
