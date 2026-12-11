@@ -15,7 +15,7 @@ _"Anything that's worth doing, is worth overdoing."_
 Table of contents to jump straight to the problem you're looking for.
 
 <details open>
- <summary>2026 (20x⭐)</summary>
+ <summary>2026 (22x⭐)</summary>
  
  | Day | Title                                                     | Stars |
  |:---:|:----------------------------------------------------------|:-----:|
@@ -29,6 +29,7 @@ Table of contents to jump straight to the problem you're looking for.
  | 08  | [Word Pass](solutions/aockt/y2026/Y2026D08.kt)            | ⭐⭐  | 
  | 09  | [Peaceful Parlor](solutions/aockt/y2026/Y2026D09.kt)      | ⭐⭐  | 
  | 10  | [Icy Expanse](solutions/aockt/y2026/Y2026D10.kt)          | ⭐⭐  | 
+ | 11  | [Sprawling Warehouse](solutions/aockt/y2026/Y2026D11.kt)  | ⭐⭐  |
 
 </details>
 
