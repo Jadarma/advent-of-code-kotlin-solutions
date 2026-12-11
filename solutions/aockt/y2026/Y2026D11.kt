@@ -29,17 +29,14 @@ object Y2026D11 : Solution {
                 if (add) (range.first - delta)..(range.last - delta)
                 else (delta - range.last)..(delta - range.first)
 
-            val noopRange = when (condition) {
-                true -> Long.MIN_VALUE..conditionValue
-                false -> conditionValue..Long.MAX_VALUE
-                null -> Long.MAX_VALUE..Long.MIN_VALUE
-            }
+            if (condition == null) return listOf(prev)
 
-            val applyRange = when (condition) {
-                true -> conditionValue.inc()..Long.MAX_VALUE
-                false -> Long.MIN_VALUE..conditionValue.dec()
-                null -> Long.MIN_VALUE..Long.MAX_VALUE
-            }
+            val noopRange =
+                if (condition) Long.MIN_VALUE..conditionValue
+                else conditionValue..Long.MAX_VALUE
+            val applyRange =
+                if (condition) conditionValue.inc()..Long.MAX_VALUE
+                else Long.MIN_VALUE..conditionValue.dec()
 
             return listOf(prev intersectWith applyRange, range intersectWith noopRange)
         }
