@@ -15,21 +15,22 @@ _"Anything that's worth doing, is worth overdoing."_
 Table of contents to jump straight to the problem you're looking for.
 
 <details open>
- <summary>2026 (22x⭐)</summary>
+ <summary>2026 (24x⭐) ✅</summary>
  
- | Day | Title                                                     | Stars |
- |:---:|:----------------------------------------------------------|:-----:|
- | 01  | [Dusty Shed](solutions/aockt/y2026/Y2026D01.kt)           | ⭐⭐  | 
- | 02  | [Fulminating Farmland](solutions/aockt/y2026/Y2026D02.kt) | ⭐⭐  | 
- | 03  | [Foggy Forest](solutions/aockt/y2026/Y2026D03.kt)         | ⭐⭐  | 
- | 04  | [Perilous Pier](solutions/aockt/y2026/Y2026D04.kt)        | ⭐⭐  | 
- | 05  | [Rhythmic Factory](solutions/aockt/y2026/Y2026D05.kt)     | ⭐⭐  | 
- | 06  | [Obscured Airfield](solutions/aockt/y2026/Y2026D06.kt)    | ⭐⭐  | 
- | 07  | [Lava Flows](solutions/aockt/y2026/Y2026D07.kt)           | ⭐⭐  | 
- | 08  | [Word Pass](solutions/aockt/y2026/Y2026D08.kt)            | ⭐⭐  | 
- | 09  | [Peaceful Parlor](solutions/aockt/y2026/Y2026D09.kt)      | ⭐⭐  | 
- | 10  | [Icy Expanse](solutions/aockt/y2026/Y2026D10.kt)          | ⭐⭐  | 
- | 11  | [Sprawling Warehouse](solutions/aockt/y2026/Y2026D11.kt)  | ⭐⭐  |
+ | Day | Title                                                      | Stars |
+ |:---:|:-----------------------------------------------------------|:-----:|
+ | 01  | [Dusty Shed](solutions/aockt/y2026/Y2026D01.kt)            | ⭐⭐  | 
+ | 02  | [Fulminating Farmland](solutions/aockt/y2026/Y2026D02.kt)  | ⭐⭐  | 
+ | 03  | [Foggy Forest](solutions/aockt/y2026/Y2026D03.kt)          | ⭐⭐  | 
+ | 04  | [Perilous Pier](solutions/aockt/y2026/Y2026D04.kt)         | ⭐⭐  | 
+ | 05  | [Rhythmic Factory](solutions/aockt/y2026/Y2026D05.kt)      | ⭐⭐  | 
+ | 06  | [Obscured Airfield](solutions/aockt/y2026/Y2026D06.kt)     | ⭐⭐  | 
+ | 07  | [Lava Flows](solutions/aockt/y2026/Y2026D07.kt)            | ⭐⭐  | 
+ | 08  | [Word Pass](solutions/aockt/y2026/Y2026D08.kt)             | ⭐⭐  | 
+ | 09  | [Peaceful Parlor](solutions/aockt/y2026/Y2026D09.kt)       | ⭐⭐  | 
+ | 10  | [Icy Expanse](solutions/aockt/y2026/Y2026D10.kt)           | ⭐⭐  | 
+ | 11  | [Sprawling Warehouse](solutions/aockt/y2026/Y2026D11.kt)   | ⭐⭐  |
+ | 12  | [Unfathomable Workshop](solutions/aockt/y2026/Y2026D12.kt) | ⭐⭐  |
 
 </details>
 
